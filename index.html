@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>林秉融 Bing-Rong Lin | 電子名片</title>
+    <meta
+      name="description"
+      content="林秉融 Bing-Rong Lin 的單頁個人電子名片，包含作品、事蹟、興趣與聯絡資訊。"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">BR</span>
+        <span data-i18n="brand">林秉融</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" data-i18n="navAbout">關於</a>
+        <a href="#works" data-i18n="navWorks">事蹟</a>
+        <a href="#contact" data-i18n="navContact">聯絡</a>
+      </nav>
+      <div class="header-actions" aria-label="Display options">
+        <button class="pill-button" id="lang-toggle" type="button" aria-label="Switch language">EN</button>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span class="sun" aria-hidden="true"></span>
+          <span class="moon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="heroEyebrow">互動設計師 / AI 原型師 / 城市觀察者</p>
+          <h1 class="reveal" data-i18n="heroTitle">林秉融 Bing-Rong Lin</h1>
+          <p class="hero-lede reveal" data-i18n="heroIntro">
+            我把資料、敘事與介面揉成能被感覺到的產品，專注於讓複雜資訊變得漂亮、快速且有人味。
+          </p>
+          <div class="hero-tags reveal" aria-label="Interests">
+            <span data-i18n="tagOne">生成式 AI</span>
+            <span data-i18n="tagTwo">聲音設計</span>
+            <span data-i18n="tagThree">長跑</span>
+            <span data-i18n="tagFour">城市攝影</span>
+          </div>
+          <div class="hero-actions reveal">
+            <a class="primary-button" href="#contact" data-i18n="ctaPrimary">聯絡我</a>
+            <a class="secondary-button" href="#works" data-i18n="ctaSecondary">查看亮點</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Animated profile visual">
+          <div class="device-frame">
+            <div class="visual-screen">
+              <div class="portrait-orbit">
+                <div class="portrait-card">
+                  <div class="portrait-face" aria-hidden="true">
+                    <span class="hair"></span>
+                    <span class="face"></span>
+                    <span class="glasses"></span>
+                    <span class="shirt"></span>
+                  </div>
+                </div>
+                <span class="orbit orbit-a"></span>
+                <span class="orbit orbit-b"></span>
+                <span class="orbit orbit-c"></span>
+              </div>
+              <div class="live-panel panel-a">
+                <span data-i18n="panelNow">目前</span>
+                <strong data-i18n="panelNowValue">打造 AI 策展工具</strong>
+              </div>
+              <div class="live-panel panel-b">
+                <span data-i18n="panelMood">靈感</span>
+                <strong data-i18n="panelMoodValue">霓虹雨夜 + 極簡介面</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Profile highlights">
+        <div class="ticker-track">
+          <span data-i18n="tickerOne">UX Strategy</span>
+          <span>Prototype Lab</span>
+          <span data-i18n="tickerTwo">Creative Coding</span>
+          <span>AI Workflow</span>
+          <span data-i18n="tickerThree">Data Storytelling</span>
+          <span>Motion System</span>
+          <span data-i18n="tickerOne">UX Strategy</span>
+          <span>Prototype Lab</span>
+          <span data-i18n="tickerTwo">Creative Coding</span>
+          <span>AI Workflow</span>
+        </div>
+      </section>
+
+      <section class="section-shell split-section" id="about">
+        <div>
+          <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+          <h2 data-i18n="aboutTitle">關於我</h2>
+          <p data-i18n="aboutText">
+            予澄是住在台北的虛構產品設計師，曾為文化科技、健康資料與教育平台設計互動體驗。她喜歡把看似冰冷的系統變成有節奏的故事，讓使用者在第一眼就知道下一步該往哪裡去。
+          </p>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card tilt">
+            <strong data-count="42">0</strong>
+            <span data-i18n="metricOne">完成原型</span>
+          </article>
+          <article class="metric-card tilt">
+            <strong data-count="18">0</strong>
+            <span data-i18n="metricTwo">跨域合作</span>
+          </article>
+          <article class="metric-card tilt">
+            <strong data-count="9">0</strong>
+            <span data-i18n="metricThree">公開分享</span>
+          </article>
+          <article class="metric-card tilt">
+            <strong data-count="120">0</strong>
+            <span data-i18n="metricFour">咖啡筆記</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell" id="works">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="worksEyebrow">Milestones</p>
+          <h2 data-i18n="worksTitle">事蹟與亮點</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card tilt">
+            <span class="story-year">2026</span>
+            <h3 data-i18n="storyOneTitle">Nebula Notes 獲選年度創意工具</h3>
+            <p data-i18n="storyOneText">把會議、草圖與語音備忘錄轉成互動知識地圖，協助團隊在 3 分鐘內找到決策脈絡。</p>
+          </article>
+          <article class="story-card tilt">
+            <span class="story-year">2025</span>
+            <h3 data-i18n="storyTwoTitle">策劃「城市感測器」資料展</h3>
+            <p data-i18n="storyTwoText">以即時空氣、聲音與步行資料生成動態牆面，讓觀眾看見城市正在呼吸。</p>
+          </article>
+          <article class="story-card tilt">
+            <span class="story-year">2024</span>
+            <h3 data-i18n="storyThreeTitle">設計遠距醫療陪伴介面</h3>
+            <p data-i18n="storyThreeText">把複雜的追蹤數據轉成日常化提醒，使長照個案回覆率提升 31%。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell capability-section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skillEyebrow">Toolkit</p>
+          <h2 data-i18n="skillTitle">擅長把靈感變成可用系統</h2>
+        </div>
+        <div class="capability-grid">
+          <article class="capability-card">
+            <div class="capability-icon">01</div>
+            <h3 data-i18n="capOneTitle">互動敘事</h3>
+            <p data-i18n="capOneText">建立資訊節奏、微互動與滾動式動態，讓頁面像產品發表一樣有層次。</p>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon">02</div>
+            <h3 data-i18n="capTwoTitle">AI 工作流</h3>
+            <p data-i18n="capTwoText">設計 prompt 系統、資料整理流程與快速原型，協助團隊把想法推進到可測試。</p>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon">03</div>
+            <h3 data-i18n="capThreeTitle">設計系統</h3>
+            <p data-i18n="capThreeText">整理元件、色彩、動態規則與無障礙細節，讓品牌在不同裝置上保持一致。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell contact-section" id="contact">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">一起做點發光的東西</h2>
+          <p data-i18n="contactText">歡迎討論產品策略、互動網站、AI 原型或週末攝影散步。以下都是虛構聯絡資料。</p>
+        </div>
+        <div class="contact-panel">
+          <a href="mailto:hello@bingrong-lin.example" class="contact-link">
+            <span>Email</span>
+            <strong>hello@bingrong-lin.example</strong>
+          </a>
+          <a href="#" class="contact-link">
+            <span>Instagram</span>
+            <strong>@bingrong.codes.light</strong>
+          </a>
+          <a href="#" class="contact-link">
+            <span>LinkedIn</span>
+            <strong>/in/bingrong-lin-lab</strong>
+          </a>
+          <a href="#" class="contact-link">
+            <span>GitHub</span>
+            <strong>@bingrong-lab</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footer">© 2026 林秉融 Bing-Rong Lin. Fictional profile for demo use.</span>
+    </footer>
+  </body>
+</html>
